@@ -14,7 +14,7 @@
     "require-dev": {
         "guzzlehttp/guzzle": "^8.2",
         "motley/ecs-config": "^3.0.2",
-        "nette/php-generator": "4.2.2",
+        "nette/php-generator": "4.2.4",
         "phpstan/phpstan": "^2.2.2",
         "phpunit/phpunit": "^11.5"
     },
